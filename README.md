@@ -1,16 +1,19 @@
-## Hi there 👋
+### Senior Android Engineer · Kotlin Multiplatform · Jetpack Compose
 
-<!--
-**zagart/zagart** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+10+ years building Android apps — from legacy XML views to large multi-module
+Jetpack Compose codebases. I enjoy designing shared UI systems, navigation, and
+compile-time tooling, and I'm building a set of Kotlin Multiplatform libraries
+with public documentation.
 
-Here are some ideas to get you started:
+**Libraries & docs → [zagart-docs.pages.dev](https://zagart-docs.pages.dev)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Public playgrounds and experiments:
+
+- [navigation-template](https://github.com/zagart/navigation-template) — multi-tab Compose navigation with isolated per-tab back stacks and deep links
+- [compose](https://github.com/zagart/compose) — Android Compose playground
+- [museum](https://github.com/zagart/museum) — client app for the Rijksmuseum API
+- [observer-android](https://github.com/zagart/observer-android) — server data monitoring client
+
+Also exploring Rust and local-first AI tooling.
+
+📍 Georgia (remote)
